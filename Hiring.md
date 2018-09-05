@@ -12,19 +12,19 @@ Proposed Process:
 Hiring Need Identified
 Once leadership has approved the addition of a new team member, next steps include:
 
-
-Position Descriptions Analysis and Draft: 
-If this is a new position, or a significant variation on an existing role, the Operations Team will interview the hiring manager and begin work on a draft position description for review and finalization 
+**Write a Job Description **
+If this is a new position, or a significant variation on an existing role, the Operations Team will interview the hiring manager and begin work on a draft position description for review and finalization. 
 If this is an existing position, the Operations team will review the existing description with the hiring manager and update as needed
 
-
-Posting and Awareness Stage:
+**Communicate Job Description**
 Web Site Posting: In this stage, the position description is listed on the website e with a link to the applicants database to facilitate applicant information submission
+
 Internal Announcement: The Operations teams announces to the Coop that we are actively hiring a new position.  The position description is circulated to the internal team for three reasons:
-In the spirit of our values in action, we want all hiring activity to be visible to all Coop members
-If internal Coop team members are interested in the position, they are able to contact operations and let the team know that they would like to be considered for the position
-We actively rely upon the team member social networks to spread the word and create interest in the position
-External postings: The ops team will compile a shortlist of sites and services where candidates may see the description or we can target and identify key candidates to approach.  The sites will be determined based on the hiring budget and the type of position we are looking to fill, as well as recommendations from the hiring manager.
+
+* In the spirit of our values in action, we want all hiring activity to be visible to all Coop members
+* If internal Coop team members are interested in the position, they are able to contact operations and let the team know that they would like to be considered for the position
+* We actively rely upon the team member social networks to spread the word and create interest in the position
+* External postings: The ops team will compile a shortlist of sites and services where candidates may see the description or we can target and identify key candidates to approach.  The sites will be determined based on the hiring budget and the type of position we are looking to fill, as well as recommendations from the hiring manager.
 Candidates Selected and Screened
 Candidate funnel and selection for interviews: Many of the non-technical positions are more unique and will be harder to find the right skill blend in candidates.  That said:
 The posting will be live for no less that two weeks to collect candidates and should stay live until the finalist accepts a Bocoup offer of employment
@@ -35,8 +35,7 @@ Is there passion in their voice (that is not irrationally exuberant) around the 
 Do they express themselves in a way that indicates an initial fit with the cultural values?
 If the candidate passes these checks, they will be considered for a team member interview
 
-NOTE: All candidates who receive a phone screen are entered into the applicant database so that team notes can be collected.  This entry can be done manually if necessary at https://applicants.bocoup.com/
-
+NOTE: All candidates who receive a phone screen are entered into the applicant database so that team notes can be collected.
 
 Team Member Interview: This is a face-to-face or phone interview with the hiring manager.  Based on the go / no-go decision from the hiring manager, the candidate is dismissed from the process or scheduled for a full day of team interviews
 Preferred Timing: 20 to 30 business days for the entire process. Glassdoor notes that the technical hiring process now averages at 35 days and the non-technical process averaging at 23 days. If the candidate pool is rich, we would hope to trend toward the lower end of the spectrum:
@@ -47,6 +46,7 @@ Phone screen and hiring screen before end of 20 day window if possible
 All qualified candidates are brought in for group interviews in the same two week period if possible
 Hiring decision, offer, and regrets communications made in same week if possible
 No more than 5 candidates will be screened. No more than 3 candidates will be brought in for team interview process, and never on the same day.
+
 Team Interview Process for Qualified Candidates
 After the final screen, as outlined above, the operations team will brief the hiring manager and make recommendations for qualified candidates to be brought in for team interview process. The operations team will send an email to the candidate to invite them for a team interview and outline the following schedule as well as brief them on the presentation aspect of the day (this can also be done via phone call and followed up with an email)”
 
