@@ -13,8 +13,8 @@ Hiring Need Identified
 Once leadership has approved the addition of a new team member, next steps include:
 
 **Write a Job Description**
-If this is a new position, or a significant variation on an existing role, the Operations Team will interview the hiring manager and begin work on a draft position description for review and finalization. 
-If this is an existing position, the Operations team will review the existing description with the hiring manager and update as needed
+If this is a new position, or a significant variation on an existing role, the HR/Operations Team will interview the hiring manager and begin work on a draft position description for review and finalization. 
+If this is an existing position, the HR/Operations team will review the existing description with the hiring manager and update as needed
 
 **Communicate Job Description**
 Website Posting: Position is posted to (Company's) job site
@@ -31,33 +31,23 @@ External postings: The ops team will compile a shortlist of sites and services w
 
 
 **Candidate Screening**
-Many of the non-technical positions are more unique and will be harder to find the right skill blend in candidates. The posting will be live for no less that two weeks to collect candidates and should stay live until the finalist accepts an offer of employment.
-
+The posting will be live for no less that two weeks to collect candidates and should stay live until the finalist accepts an offer of employment.
 
 Screening of candidate applications happens at least weekly. Any candidate who looks like a good fit for the position will be contacted by the hiring manager for a phone screen.
 
-
 Interview Checklist:
-Why is (Company) interesting to the candidate?
-Does the candidate understand the (Company's market)? Do they have prior knowledge and opinions about (Company's market)?
+Why is (company) interesting to the candidate?
+Does the candidate understand the (company's market)? Do they have prior knowledge and opinions about (company's market)?
 Is there passion in their voice (that is not irrationally exuberant) around the challenges here?
 Do they express themselves in a way that indicates an initial fit with the cultural values?
 
 If the candidate passes these checks, they will be considered for a team member interview.
 
-NOTE: All candidates who receive a phone screen are entered into the applicant database so that team notes can be collected.
+NOTE: All candidates who receive a phone screen are entered into the applicant tracking system (ATS) so that team notes can be collected.
 
-
-
-Team Member Interview: This is a face-to-face or phone interview with the hiring manager.  Based on the go / no-go decision from the hiring manager, the candidate is dismissed from the process or scheduled for a full day of team interviews
+Phone Screen: This is a face-to-face or phone interview with the hiring manager.  Based on the hiring manager's decision, he candidate is dismissed from the process or scheduled for a full day of team interviews
 Preferred Timing: 20 to 30 business days for the entire process. Glassdoor notes that the technical hiring process now averages at 35 days and the non-technical process averaging at 23 days. If the candidate pool is rich, we would hope to trend toward the lower end of the spectrum:
 
-Posting for no less than two weeks
-Candidate solicitation if applications are lagging
-Phone screen and hiring screen before end of 20 day window if possible
-All qualified candidates are brought in for group interviews in the same two week period if possible
-Hiring decision, offer, and regrets communications made in same week if possible
-No more than 5 candidates will be screened. No more than 3 candidates will be brought in for team interview process, and never on the same day.
 
 Team Interview Process for Qualified Candidates
 After the final screen, as outlined above, the operations team will brief the hiring manager and make recommendations for qualified candidates to be brought in for team interview process. The operations team will send an email to the candidate to invite them for a team interview and outline the following schedule as well as brief them on the presentation aspect of the day (this can also be done via phone call and followed up with an email)”
@@ -80,7 +70,7 @@ Please be sure to bring your laptop with you so that you can present to the grou
 
 Our address is: (Address).  If you are running late or experience any issues, I can be reached at >cell number<.  Please share your cell number with us as well so that we may be in touch if anything changes on this end.
 
-As a helpful reminder, this page documents our interview process here at Bocoup: https://bocoup.com/careers/faq
+As a helpful reminder, this page documents our interview process here at (company): 
 
 We are looking forward to meeting you!
 
@@ -88,9 +78,9 @@ Non-Technical Interview Schedule
 
 An operations team member will be designated point person for the interview. Their role includes:
 * Circulating the agenda to the internal interviewers at least two days prior to the meeting and answering any questions the interviewers might have around their role
-* Circulating and orally walking the candidate through the agenda for the day, helping to answer any questions the candidate has about who their interviewers are and why they are meeting with them
-* Making sure that the Coop is aware of the presentation and has a copy of the job description and resume prior to the event
-* Scheduling, and arranging a presenter for, the 30 minutes prior to the group presentation where the Coop reviews the position focus as a group and asks any framing questions about why this person is here and what the position is doing
+* Walking the candidate through the agenda for the day, helping to answer any questions the candidate has about who their interviewers are and why they are meeting with them
+* Making sure that the team is aware of the presentation and has a copy of the job description and resume prior to the event
+* Scheduling, and arranging a presenter for, the 30 minutes prior to the group presentation where the team reviews the position focus as a group and asks any framing questions about why this person is here and what the position is doing
 
 On the day of the team interview, a candidate will be given an itinerary upon arrival. A member of the Operations team will give the candidate a quick tour of the office, an opportunity to use the restroom and get the candidate settled before interviews begin. 
 
@@ -98,20 +88,20 @@ On the day of the team interview, a candidate will be given an itinerary upon ar
 Interview Sections
 Values Interview
 
-Goal: To assess if the candidate shares (Company)’s core values and will exhibit the values in action in their work. It is important to understand candidate’s knowledge and attitudes about (Company's market).
+Goal: To assess if the candidate shares (company)’s core values and will exhibit the values in action in their work. It is important to understand candidate’s knowledge and attitudes about (company's market).
 
 Interview checklist:
-* Has the candidate reviewed (Company)’s values? Do they have any questions about the values? Do any values resonate more than others?
-* Does the candidate express passion for (Company)’s values and work? Which aspects?
+* Has the candidate reviewed (company)’s values? Do they have any questions about the values? Do any values resonate more than others?
+* Does the candidate express passion for (company)’s values and work? Which aspects?
 * Can the candidate identify an example of a value in action?
-* Does the candidate express curiosity about (Company)’s work and the (Company's market).
+* Does the candidate express curiosity about (company)’s work and the (company's market).
  
 Skills Interview 
 * Goal: To assess if the candidate’s depth of knowledge and skill set can be applied to specific projects at Bocoup. 
 * Interview checklist:
 * Does the candidate respond confidently and knowledgeably to questions regarding a specific skill?
 * If not, is the candidate comfortable admitting they do not have experience or knowledge of a specific skill?
-* Does the candidate express curiosity about how their skills fit into current Bocoup work and projects?
+* Does the candidate express curiosity about how their skills fit into current (company) work and projects?
 * Does the candidate express a desire and eagerness to learn?
 * Can the candidate recall specific instances in which they implemented this skill or knowledge in a previous work environment?
 
@@ -138,8 +128,6 @@ Interview Checklist:
 * Does the candidate welcome feedback and discussion on the work?
 * Does the candidate offer explanation or context at appropriate times?
 
-
-
 # Info Session
 Goal: To remind the team before the presentation what is the impact of the role within the organization and what specific skills or behaviors to value. 
 
@@ -150,7 +138,7 @@ Description: The candidate is to prepare a 30-minute presentation that that high
 To assess the candidate’s ability to understand and complete the assignment in a fun, efficient and effective way. This is also a great opportunity for team members who are not otherwise involved in the interview process to assess the candidate’s potential value to the team. 
 
 ## Interview checklist:
-* Did the candidate connect an interest or project to Bocoup’s values and/or to the role?
+* Did the candidate connect an interest or project to (company's) values and/or to the role?
 * Does the candidate express excitement? 
 * Does the candidate take themselves too seriously?
 * Did the candidate answer questions respectfully and appropriately?
@@ -180,7 +168,7 @@ Once feedback has been collected for all candidates brought in for team intervie
 3. Revise the role if necessary. 
 This decision will be communicated to the Operations team for scheduling and logistics purposes.
 
-Offers of employment will be crafted by the CEO in consultation with the hiring manager. The offer will be executed by the COO via phone and email. Once a verbal offer has been accepted, the hiring manager will share the news with the Coop and kick-off the onboarding process with the Operations team.
+Offers of employment will be crafted by the hiring manager in coordination with HR/Ops. The offer will be executed by the hiring manager via phone. Once a written offer has been accepted, the hiring manager will share the news with the team and kick-off the onboarding process with the HR/Operations team.
 
 These decisions will be communicated to the candidate within a week of their interview. 
 
