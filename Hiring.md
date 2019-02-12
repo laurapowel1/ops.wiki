@@ -21,7 +21,7 @@ Website Posting: Position is posted to (Company's) job site
 
 Internal Announcement: The hiring manager announces to the team that a new position is open. This achieves:
 
-* transparency of process
+* transparency into the process
 * opportunity for current team members who wish to be considered for the role
 * ability to reach qualified candidates in team's social network
 
@@ -38,25 +38,27 @@ Screening of candidate applications happens at least weekly. Any candidate who l
 Interview Checklist:
 Why is (company) interesting to the candidate?
 Does the candidate understand the (company's market)? Do they have prior knowledge and opinions about (company's market)?
-Is there passion in their voice (that is not irrationally exuberant) around the challenges here?
+Is there passion in their voice around the challenges here?
 Do they express themselves in a way that indicates an initial fit with the cultural values?
 
 If the candidate passes these checks, they will be considered for a team member interview.
 
 NOTE: All candidates who receive a phone screen are entered into the applicant tracking system (ATS) so that team notes can be collected.
 
-Phone Screen: This is a face-to-face or phone interview with the hiring manager.  Based on the hiring manager's decision, he candidate is dismissed from the process or scheduled for a full day of team interviews
-Preferred Timing: 20 to 30 business days for the entire process. Glassdoor notes that the technical hiring process now averages at 35 days and the non-technical process averaging at 23 days. If the candidate pool is rich, we would hope to trend toward the lower end of the spectrum:
+Phone Screen: This is a face-to-face or phone interview with the hiring manager. Based on the hiring manager's decision, he candidate is dismissed from the process or scheduled for a full day of team interviews. You should aim for the hiring process to have a 20-day duration. 
 
 
 Team Interview Process for Qualified Candidates
-After the final screen, as outlined above, the operations team will brief the hiring manager and make recommendations for qualified candidates to be brought in for team interview process. The operations team will send an email to the candidate to invite them for a team interview and outline the following schedule as well as brief them on the presentation aspect of the day (this can also be done via phone call and followed up with an email)”
+After the final screen, the operations team will brief the hiring manager and make recommendations for qualified candidates to be brought in for team interview process. The operations team will send an email to the candidate to invite them for a team interview and outline the following schedule as well as brief them on the presentation aspect of the day (this can also be done via phone call and followed up with an email).
 
 Hi >Candidate<,
 
-I am excited to invite you to (company's)’s office for the next step of our interview process (link) for the >JOB< position- the team interview! We would like you to come in and spend time with various team members in 1-1 or 1-2 sessions as well as conduct a 30-minute presentation to the entire team, followed by 15 minutes of Q&A. The presentation should be about a topic you are interested in or passionate about that connects your aptitude for this specific role at (company) and also shows your personality. For example, Lorin, our Project Manager, presented on NBA team Golden State Warriors from a project management perspective. I recommend presenting with a slide-deck, though we have a whiteboard available for your use as well. 
+I am excited to invite you to (company's)’s office for the next step of our interview process (link) for >position<.  We would like you to come in and spend time with various team members in 1-1 or 1-2 sessions as well as conduct a 30-minute presentation to the entire team, followed by 15 minutes of Q&A. The presentation should be about a topic you are interested in or passionate about that connects your aptitude for this specific role at (company) and also shows your personality. For example, Susan, our Project Manager, presented on the New Orleans Pelicans from a project management perspective. I recommend presenting with a slide-deck, though we have a whiteboard available for your use as well. 
 
 Are you available on >this day< or >this day< to come in? I welcome your thoughts and I can be reached at ____________ if you have any questions. 
+
+Best,
+>Your Name<
 
 Once the candidate has selected a date, the hiring manager will reach out via email for scheduling and travel coordination. The Operations team will send an email announcing the interview to the team and invite everyone to candidate’s presentation and linking them to the candidate’s application in the ATS. 
 
@@ -157,7 +159,7 @@ To answer any outstanding questions from the candidate and discuss next steps in
 
 At the end of the day, a member of the Operations team will show the candidate out and communicate the timeline for response from the team (1 week). 
 
-Feedback is going to be collected via a Google Form. The feedback will be collected and rolled up into a document for the hiring manager and the Operations team to review - the link will be pasted into the applicant Nest application once we have received all relevant feedback. The #interview Slack channel should be used solely for relevant questions during the team interview day. This will ensure that feedback is recorded and organized effectively and efficiently. 
+Feedback is going to be collected via a Google Form. The feedback will be collected and rolled up into a document for the hiring manager and the Operations team to review - the link will be pasted into the ATS once all feedback has been received. The #interview Slack channel should be used solely for relevant questions during the team interview day. This will ensure that feedback is recorded and organized effectively and efficiently. 
 
 Team members who are unable to interview the candidate on that day but express an interest in meeting with the candidate (and are stakeholders in the decision-making process) will have a call or in-person chat scheduled for soon as schedules will accommodate to ensure expediency in decision-making. 
 
