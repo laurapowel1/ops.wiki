@@ -18,7 +18,6 @@ If this is an existing position, the HR/Operations team will review the existing
 
 **Communicate Job Description**
 Website Posting: Position is posted to (Company's) job site
-
 Internal Announcement: The hiring manager announces to the team that a new position is open. This achieves:
 
 * transparency into the process
